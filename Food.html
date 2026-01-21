@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>nipuna food court</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #f8f8f8; }
+
+    /* Header */
+    header {
+      background: #ff4d4d;
+      color: #fff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { font-size: 28px; }
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') no-repeat center/cover;
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+    }
+    .hero h2 { font-size: 48px; margin-bottom: 10px; }
+    .hero p { font-size: 40px; }
+
+    /* Menu Section */
+    .menu {
+      padding: 40px;
+      text-align: center;
+    }
+    .menu h2 { font-size: 36px; margin-bottom: 30px; }
+    .menu-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .card h3 { margin: 15px 0 10px; }
+    .card p { color: #555; }
+
+    /* About */
+    .about {
+      background: #fff;
+      padding: 40px;
+      text-align: center;
+    }
+    .about h2 { font-size: 32px; margin-bottom: 15px; }
+    .about p { font-size: 18px; color: #555; }
+
+    /* Contact */
+    .contact {
+      padding: 40px;
+      text-align: center;
+    }
+    .contact h2 { font-size: 32px; margin-bottom: 15px; }
+    .contact p { font-size: 18px; }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 style="font-weight: bold; text-transform: uppercase;"> nipuna grand</h1>
+    <nav style="text-align: center; text-transform: uppercase; font-weight: bold;">
+      <a href="#">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h2>tasty Food, Delivered Fast</h2>
+      <p>Fresh • Tasty • Hygienic</p>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2 style="text-transform: uppercase; color: rgb(241, 13, 62);">Our Menu</h2>
+    <div class="menu-items">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Pizza">
+        <h3>Pizza</h3>
+        <p>Cheesy and delicious pizzas.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Burger">
+        <h3>Burger</h3>
+        <p>Juicy burgers </p>
+      </div>
+      <div class="card">
+        <img src="C:\Users\yasee\OneDrive\Pictures\biryani.jpg" alt="Biryani">
+        <h3>Biryani</h3>
+        <p>Spicy and flavorful biryani.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 style="text-transform: uppercase; color: fuchsia;">About Us</h2>
+    <p>nipuna grand provides high-quality food made with love.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 style="text-transform: uppercase; color: fuchsia;">Contact Us</h2>
+    <p>Email: yaseen@gmail.com</p>
+    <p>Phone: +91 7893676728</p>
+  </section>
+
+  <footer>
+    <p>© 2026 nipuna grand | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
